@@ -8,6 +8,11 @@ public class Controle
     public KeyCode runKey = KeyCode.LeftShift;
     public KeyCode enteractKey = KeyCode.E;
     public KeyCode menuKey = KeyCode.Escape;
+    public KeyCode mapKey = KeyCode.M;
+    public KeyCode fastSaveKey = KeyCode.F5;
+    public KeyCode fastLoadKey = KeyCode.F9;
+
+
 }
 
 [Serializable]

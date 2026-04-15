@@ -9,6 +9,7 @@ public class PlayerMove : MonoBehaviour
     private Rigidbody2D _rb;
     private Vector2 movement;
 
+    public PlayerSettings settings;
 
     
 
@@ -22,12 +23,18 @@ public class PlayerMove : MonoBehaviour
     [SerializeField] private KeyCode sneakKey = KeyCode.LeftControl;
     [SerializeField] private KeyCode sprintKey = KeyCode.LeftShift;
 
+
+
     [Header("Status")]
     public bool isRunning = false;
     public bool isSneak = false;
 
-    
+
     // Start is called before the first frame update
+    private void Awake() {
+        sneakKey = settings.controle.sneakKey;
+        sprintKey = settings.controle.runKey;
+    }
     void Start()
     {
         //AM = GetComponent<AnimationManager>();
@@ -66,11 +73,10 @@ public class PlayerMove : MonoBehaviour
         }
     }
 
-    public void MoveAt(float x, float y)
-    {
-        _rb.transform.position = new Vector3(x,y,0);
+    public void MoveAt(float x, float y) {
+        _rb.transform.position = new Vector2(x, y);
     }
-    
+
     void FixedUpdate()
     {
         _rb.linearVelocity = movement * currentSpeed;

@@ -16,7 +16,7 @@ public class DialogSc : MonoBehaviour
 
     public void StartDialog(DialogAsset dialog)
     {
-        Debug.Log("dialog is started with "+dialog.name);
+        //Debug.Log("dialog is started with "+dialog.name);
         currentDialog = dialog;
         currentLineId = 0;
         dialogPanel.SetActive(true);
@@ -31,6 +31,7 @@ public class DialogSc : MonoBehaviour
 
         var line = currentDialog.lines[currentLineId];
         speakerText.text = line.speaker;
+
         dialogText.text  = line.text;
 
         for (int i = 0; i < answerButtons.Length; i++)
@@ -63,6 +64,8 @@ public class DialogSc : MonoBehaviour
         currentLineId = nextId;
         ShowLine();
     }
+
+
 
     public void EndDialog()
     {

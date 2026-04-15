@@ -4,10 +4,10 @@ using UnityEngine.Rendering.Universal;
 public class DayNight : MonoBehaviour {
     [SerializeField] private Light2D sunLight;
     [SerializeField] private float rotationSpeed = 0.2f;
-
     private float currentRotation = 300f;
 
-    private void Update() {
+
+    public void fixedUpdate() {
         // Вращаем свет вокруг оси X
         currentRotation += rotationSpeed * Time.deltaTime;
 

@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.5f1-a1ec4b2f2d19' branch; Version is '6000.3.5f2 (3fa8bc678cb0) revision 4171964'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26100) EnterpriseS' Language: 'ru' Physical Memory: 15706 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dudin" at "2026-04-01T17:48:21.1716431Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'ru' Physical Memory: 24386 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-sasha" at "2026-04-14T17:18:35.1696193Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-04-01T17:48:21Z
+Date: 2026-04-14T17:18:35Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.5f2\Editor\Unity.exe
@@ -15,13 +15,13 @@ C:\Program Files\Unity\Hub\Editor\6000.3.5f2\Editor\Unity.exe
 -name
 AssetImportWorker1
 -projectPath
-C:/Users/Dudin/Desktop/Новая папка/Новая папка
+C:/Users/sasha/Downloads/Unity-master/Unity-master
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-62561
+57124
 -licensingIpc
-LicenseClient-Dudin
+LicenseClient-sasha
 -job-worker-count
 5
 -background-job-worker-count
@@ -30,8 +30,8 @@ LicenseClient-Dudin
 1
 -name
 AssetImport
-Successfully changed project path to: C:/Users/Dudin/Desktop/Новая папка/Новая папка
-C:/Users/Dudin/Desktop/Новая папка/Новая папка
+Successfully changed project path to: C:/Users/sasha/Downloads/Unity-master/Unity-master
+C:/Users/sasha/Downloads/Unity-master/Unity-master
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
     "memorysetup-temp-allocator-size-audio-worker=65536"
@@ -67,12 +67,14 @@ C:/Users/Dudin/Desktop/Новая папка/Новая папка
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [12296]  Target information:
+Player connection [19392]  Target information:
 
-Player connection [12296]  * "[IP] 192.168.3.2 [Port] 0 [Flags] 2 [Guid] 4087478897 [EditorId] 4087478897 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-KSNQLB3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [19392]  * "[IP] 192.168.0.101 [Port] 0 [Flags] 2 [Guid] 2694686776 [EditorId] 2694686776 [Version] 1048832 [Id] WindowsEditor(7,sashaI5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [12296] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [12296] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [19392]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2694686776 [EditorId] 2694686776 [Version] 1048832 [Id] WindowsEditor(7,sashaI5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19392] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19392] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -84,72 +86,70 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 25.91 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 4.28 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/Dudin/Desktop/Новая папка/Новая папка/Assets
+[Subsystems] Discovering subsystems at path C:/Users/sasha/Downloads/Unity-master/Unity-master/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: AMD Radeon(TM) Graphics (ID=0x164c)
-    Vendor:   ATI
-    VRAM:     7853 MB
-    Driver:   31.0.12046.15003
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12115 MB
+    Driver:   32.0.15.9597
 Invalid texture used for cursor - check importer settings or texture creation. Texture must be RGBA32, readable, have alphaIsTransparency enabled and have no mip chain.
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56220
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56804
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.006323 seconds.
-- Loaded All Assemblies, in  1.409 seconds
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
+Registered in 0.001652 seconds.
+- Loaded All Assemblies, in  0.589 seconds
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              8da753a4146b4510adb7034a33069307
-  Correlation Id:          7e11b6b00a01b8b93cb2f62bc8b206eb
-  External correlation Id: 2342929084115272270
-  Machine Id:              pOy27dubC7sZehPcUz8og5Z6FJg=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Dudin" (connect: 0.00s, validation: 0.00s, handshake: 3.59s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Dudin-notifications" at "2026-04-01T17:48:24.7673959Z"
-[Licensing::Module] Licensing Background thread has ended after 3.60s
+  Session Id:              b97e7474c2e04d55bd11066569c7d4d0
+  Correlation Id:          2f6582ee7aa377b86fa9995626c68a13
+  External correlation Id: 4579903805968898525
+  Machine Id:              CCxQnXvanXKekcNYPiXI56Wm0hc=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-sasha" (connect: 0.00s, validation: 0.00s, handshake: 1.29s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-sasha-notifications" at "2026-04-14T17:18:36.4572732Z"
+[Licensing::Module] Licensing Background thread has ended after 1.29s
+Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.904 seconds
-Domain Reload Profiling: 3308ms
-	BeginReloadAssembly (408ms)
+- Finished resetting the current domain, in  0.484 seconds
+Domain Reload Profiling: 1071ms
+	BeginReloadAssembly (163ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (2ms)
-	RebuildCommonClasses (164ms)
-	RebuildNativeTypeToScriptingClass (55ms)
-	initialDomainReloadingComplete (156ms)
-	LoadAllAssembliesAndSetupDomain (620ms)
-		LoadAssemblies (399ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (58ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (291ms)
+		LoadAssemblies (161ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (612ms)
-			TypeCache.Refresh (606ms)
-				TypeCache.ScanAssembly (566ms)
+		AnalyzeDomain (288ms)
+			TypeCache.Refresh (285ms)
+				TypeCache.ScanAssembly (257ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (1906ms)
+	FinalizeReload (484ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1664ms)
+		SetupLoadedEditorAssemblies (444ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (200ms)
-			SetLoadedEditorAssemblies (15ms)
-			BeforeProcessingInitializeOnLoad (415ms)
-			ProcessInitializeOnLoadAttributes (683ms)
-			ProcessInitializeOnLoadMethodAttributes (350ms)
+			InitializePlatformSupportModulesInManaged (64ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (107ms)
+			ProcessInitializeOnLoadAttributes (192ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -167,13 +167,12 @@ Begin MonoManager ReloadAssembly
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-- Loaded All Assemblies, in  3.642 seconds
+- Loaded All Assemblies, in  0.918 seconds
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 6.38 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 1.23 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -184,698 +183,326 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.190 seconds
-Domain Reload Profiling: 6814ms
-	BeginReloadAssembly (671ms)
+- Finished resetting the current domain, in  1.014 seconds
+Domain Reload Profiling: 1929ms
+	BeginReloadAssembly (197ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (28ms)
+		DisableScriptedObjects (8ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (104ms)
-	RebuildCommonClasses (142ms)
-	RebuildNativeTypeToScriptingClass (47ms)
-	initialDomainReloadingComplete (169ms)
-	LoadAllAssembliesAndSetupDomain (2592ms)
-		LoadAssemblies (1838ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (617ms)
+		LoadAssemblies (386ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (1133ms)
-			TypeCache.Refresh (750ms)
-				TypeCache.ScanAssembly (703ms)
-			BuildScriptInfoCaches (329ms)
-			ResolveRequiredComponents (42ms)
-	FinalizeReload (3192ms)
+		AnalyzeDomain (344ms)
+			TypeCache.Refresh (230ms)
+				TypeCache.ScanAssembly (212ms)
+			BuildScriptInfoCaches (97ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (1015ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2629ms)
+		SetupLoadedEditorAssemblies (860ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (9ms)
-			SetLoadedEditorAssemblies (12ms)
-			BeforeProcessingInitializeOnLoad (601ms)
-			ProcessInitializeOnLoadAttributes (1501ms)
-			ProcessInitializeOnLoadMethodAttributes (484ms)
-			AfterProcessingInitializeOnLoad (20ms)
-			EditorAssembliesLoaded (1ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (164ms)
+			ProcessInitializeOnLoadAttributes (554ms)
+			ProcessInitializeOnLoadMethodAttributes (133ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (23ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
-Refreshing native plugins compatible for Editor in 16.75 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.37 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7298 unused Assets / (3.6 MB). Loaded Objects now: 8131.
-Memory consumption went from 157.8 MB to 154.1 MB.
-Total: 44.470100 ms (FindLiveObjects: 2.555800 ms CreateObjectMapping: 4.109700 ms MarkObjects: 28.759600 ms  DeleteObjects: 9.042000 ms)
+Unloading 7310 unused Assets / (5.0 MB). Loaded Objects now: 8143.
+Memory consumption went from 159.6 MB to 154.6 MB.
+Total: 10.326900 ms (FindLiveObjects: 0.840200 ms CreateObjectMapping: 0.761200 ms MarkObjects: 6.027500 ms  DeleteObjects: 2.696500 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 57726.123710 seconds.
-  path: Assets/Prephs/Player.prefab
-  artifactKey: Guid(1874998cc619f4f4098620ac814014bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prephs/Player.prefab using Guid(1874998cc619f4f4098620ac814014bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6e7201d9642b9f71c5e2acb7997fbfbc') in 1.7121301 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 44
+  Time since last request: 2453.424074 seconds.
+  path: Assets/Sprites/UIBundleFree/UiCozyFree.png
+  artifactKey: Guid(b1c48cc9274b57c4d923cc14d051fafc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/UIBundleFree/UiCozyFree.png using Guid(b1c48cc9274b57c4d923cc14d051fafc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '29c64300e406ca50484a5fda4f164f08') in 0.2871722 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 107
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000086 seconds.
-  path: Assets/Prephs/NPC Variant.prefab
-  artifactKey: Guid(521f5a08942b9d94486aee6e50e85b19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prephs/NPC Variant.prefab using Guid(521f5a08942b9d94486aee6e50e85b19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4eaf1b41de6fa150b72babf50476a405') in 0.3796705 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 32
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000107 seconds.
-  path: Assets/ScriptableObject/Settings.cs
-  artifactKey: Guid(63831b4f884c3d048a90bc069d925e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/ScriptableObject/Settings.cs using Guid(63831b4f884c3d048a90bc069d925e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f791cd31a94e38b230296e6af06fa997') in 0.040953 seconds
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/UIBundleFree
+  artifactKey: Guid(087c245d72abb504da5a8eee3775baa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/UIBundleFree using Guid(087c245d72abb504da5a8eee3775baa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17330d183bc89b2b397d8e35838f317b') in 0.0025159 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/Prephs/NPC Variant.prefab
-  artifactKey: Guid(521f5a08942b9d94486aee6e50e85b19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prephs/NPC Variant.prefab using Guid(521f5a08942b9d94486aee6e50e85b19) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6bf00273107346c3c7b05a2d8a84c4dc') in 0.0622102 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 76
+  Time since last request: 0.000023 seconds.
+  path: Assets/Sprites/UIBundleFree/MediavelFree.png
+  artifactKey: Guid(a01841267085b604e88fbae42b67dcc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/UIBundleFree/MediavelFree.png using Guid(a01841267085b604e88fbae42b67dcc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c6a08e6a54951677bc8c9e9b35d41c95') in 0.1541914 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 85
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000105 seconds.
-  path: Assets/Scripts/DialogTringger.cs
-  artifactKey: Guid(a1605fd9d60f9f84f983b8e06ba66652) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/DialogTringger.cs using Guid(a1605fd9d60f9f84f983b8e06ba66652) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '092314f1bdc0c41eda77931a297c9b14') in 0.0361348 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.58 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7286 unused Assets / (4.3 MB). Loaded Objects now: 8235.
-Memory consumption went from 157.8 MB to 153.5 MB.
-Total: 38.906700 ms (FindLiveObjects: 1.578300 ms CreateObjectMapping: 3.054200 ms MarkObjects: 27.246300 ms  DeleteObjects: 7.024000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 287.212500 seconds.
-  path: Assets/ScriptableObject/Settings.cs
-  artifactKey: Guid(63831b4f884c3d048a90bc069d925e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/ScriptableObject/Settings.cs using Guid(63831b4f884c3d048a90bc069d925e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5ab8e30cda94169e07498a2436de6e0e') in 0.0296098 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000056 seconds.
-  path: Assets/Scripts/DialogTringger.cs
-  artifactKey: Guid(a1605fd9d60f9f84f983b8e06ba66652) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/DialogTringger.cs using Guid(a1605fd9d60f9f84f983b8e06ba66652) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3a09638b4365b7ef2dda08bc4038611') in 0.0245217 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 8.648748 seconds.
-  path: Assets/Settings/Renderer2D.asset
-  artifactKey: Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Settings/Renderer2D.asset using Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '403a0a9c0aeae1e5730532c1b4a28511') in 0.0024235 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000045 seconds.
-  path: Assets/Settings/UniversalRP.asset
-  artifactKey: Guid(681886c5eb7344803b6206f758bf0b1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Settings/UniversalRP.asset using Guid(681886c5eb7344803b6206f758bf0b1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6f27c350e4df274e5826fd87b7b1b524') in 0.0017572 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.16 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7286 unused Assets / (5.2 MB). Loaded Objects now: 8235.
-Memory consumption went from 157.8 MB to 152.5 MB.
-Total: 25.831500 ms (FindLiveObjects: 1.414000 ms CreateObjectMapping: 1.775300 ms MarkObjects: 16.338600 ms  DeleteObjects: 6.301000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 22.804247 seconds.
-  path: Assets/ScriptableObject/PlayerSettings.cs
-  artifactKey: Guid(63831b4f884c3d048a90bc069d925e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/ScriptableObject/PlayerSettings.cs using Guid(63831b4f884c3d048a90bc069d925e6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ffa89de973abd6a48239b87d3fb017e') in 0.0283879 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Prepare
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  2.293 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 5.51 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.157 seconds
-Domain Reload Profiling: 4446ms
-	BeginReloadAssembly (638ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (80ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (121ms)
-	RebuildCommonClasses (106ms)
-	RebuildNativeTypeToScriptingClass (44ms)
-	initialDomainReloadingComplete (82ms)
-	LoadAllAssembliesAndSetupDomain (1417ms)
-		LoadAssemblies (1025ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (698ms)
-			TypeCache.Refresh (24ms)
-				TypeCache.ScanAssembly (2ms)
-			BuildScriptInfoCaches (612ms)
-			ResolveRequiredComponents (45ms)
-	FinalizeReload (2158ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1713ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (6ms)
-			SetLoadedEditorAssemblies (12ms)
-			BeforeProcessingInitializeOnLoad (491ms)
-			ProcessInitializeOnLoadAttributes (986ms)
-			ProcessInitializeOnLoadMethodAttributes (206ms)
-			AfterProcessingInitializeOnLoad (13ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (36ms)
-Refreshing native plugins compatible for Editor in 3.55 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7296 unused Assets / (5.1 MB). Loaded Objects now: 8166.
-Memory consumption went from 160.4 MB to 155.4 MB.
-Total: 21.685200 ms (FindLiveObjects: 1.699100 ms CreateObjectMapping: 1.345000 ms MarkObjects: 12.498200 ms  DeleteObjects: 6.139800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 420.146690 seconds.
-  path: Assets/Scripts/DialogTringger.cs
-  artifactKey: Guid(a1605fd9d60f9f84f983b8e06ba66652) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/DialogTringger.cs using Guid(a1605fd9d60f9f84f983b8e06ba66652) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b9d1eab75cb8c675772098c37ae68bf') in 0.2328767 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/ScriptableObject/Dialog.cs
-  artifactKey: Guid(1682474d53deca548930cd123923594b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/ScriptableObject/Dialog.cs using Guid(1682474d53deca548930cd123923594b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c06c5edbe639d73ba61bbcf8b1522a0e') in 0.0284876 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 3940.891967 seconds.
-  path: Assets/Prephs/NPC Variant.prefab
-  artifactKey: Guid(521f5a08942b9d94486aee6e50e85b19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prephs/NPC Variant.prefab using Guid(521f5a08942b9d94486aee6e50e85b19) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f29e30735107b21bfdf43bae063ddde3') in 1.4593658 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 78
-
-========================================================================
-Received Prepare
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  3.021 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 6.52 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.360 seconds
-Domain Reload Profiling: 5386ms
-	BeginReloadAssembly (757ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (102ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (1ms)
-		CreateAndSetChildDomain (171ms)
-	RebuildCommonClasses (152ms)
-	RebuildNativeTypeToScriptingClass (51ms)
-	initialDomainReloadingComplete (93ms)
-	LoadAllAssembliesAndSetupDomain (1972ms)
-		LoadAssemblies (1530ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (773ms)
-			TypeCache.Refresh (15ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (683ms)
-			ResolveRequiredComponents (57ms)
-	FinalizeReload (2361ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1875ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (11ms)
-			BeforeProcessingInitializeOnLoad (473ms)
-			ProcessInitializeOnLoadAttributes (1103ms)
-			ProcessInitializeOnLoadMethodAttributes (263ms)
-			AfterProcessingInitializeOnLoad (18ms)
-			EditorAssembliesLoaded (2ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (48ms)
-Refreshing native plugins compatible for Editor in 6.30 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7296 unused Assets / (4.5 MB). Loaded Objects now: 8189.
-Memory consumption went from 162.5 MB to 158.0 MB.
-Total: 30.472200 ms (FindLiveObjects: 1.641000 ms CreateObjectMapping: 1.989600 ms MarkObjects: 18.224900 ms  DeleteObjects: 8.613600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 174.301540 seconds.
-  path: Assets/Prephs/NPC.prefab
-  artifactKey: Guid(a5169aedd3b6e9b43b5c9939c6d53a21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prephs/NPC.prefab using Guid(a5169aedd3b6e9b43b5c9939c6d53a21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '383577d1633cd3232ae3e53058c375f1') in 0.3496246 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Prepare
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  2.277 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.90 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.429 seconds
-Domain Reload Profiling: 4705ms
-	BeginReloadAssembly (568ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (44ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (1ms)
-		CreateAndSetChildDomain (119ms)
-	RebuildCommonClasses (112ms)
-	RebuildNativeTypeToScriptingClass (44ms)
-	initialDomainReloadingComplete (75ms)
-	LoadAllAssembliesAndSetupDomain (1475ms)
-		LoadAssemblies (1028ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (725ms)
-			TypeCache.Refresh (16ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (652ms)
-			ResolveRequiredComponents (44ms)
-	FinalizeReload (2430ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1923ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (10ms)
-			SetLoadedEditorAssemblies (13ms)
-			BeforeProcessingInitializeOnLoad (496ms)
-			ProcessInitializeOnLoadAttributes (1117ms)
-			ProcessInitializeOnLoadMethodAttributes (270ms)
-			AfterProcessingInitializeOnLoad (16ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (45ms)
-Refreshing native plugins compatible for Editor in 5.61 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7296 unused Assets / (5.0 MB). Loaded Objects now: 8192.
-Memory consumption went from 162.4 MB to 157.4 MB.
-Total: 24.129900 ms (FindLiveObjects: 1.922200 ms CreateObjectMapping: 1.894400 ms MarkObjects: 14.763600 ms  DeleteObjects: 5.546100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  2.452 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 3.86 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.428 seconds
-Domain Reload Profiling: 4879ms
-	BeginReloadAssembly (660ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (58ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (1ms)
-		CreateAndSetChildDomain (178ms)
-	RebuildCommonClasses (120ms)
-	RebuildNativeTypeToScriptingClass (53ms)
-	initialDomainReloadingComplete (91ms)
-	LoadAllAssembliesAndSetupDomain (1526ms)
-		LoadAssemblies (1104ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (688ms)
-			TypeCache.Refresh (18ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (622ms)
-			ResolveRequiredComponents (35ms)
-	FinalizeReload (2429ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1941ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (16ms)
-			BeforeProcessingInitializeOnLoad (538ms)
-			ProcessInitializeOnLoadAttributes (1105ms)
-			ProcessInitializeOnLoadMethodAttributes (258ms)
-			AfterProcessingInitializeOnLoad (18ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (42ms)
-Refreshing native plugins compatible for Editor in 4.83 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7296 unused Assets / (4.8 MB). Loaded Objects now: 8195.
-Memory consumption went from 162.4 MB to 157.6 MB.
-Total: 31.998000 ms (FindLiveObjects: 2.196400 ms CreateObjectMapping: 3.463400 ms MarkObjects: 18.684400 ms  DeleteObjects: 7.650000 ms)
-
-Prepare: number of updated asset objects reloaded= 20
-========================================================================
-Received Import Request.
-  Time since last request: 184843.321852 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Bar01a.png
-  artifactKey: Guid(2c3dcdf201ef5054da979b9aa116b4d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Bar01a.png using Guid(2c3dcdf201ef5054da979b9aa116b4d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e32efe94bb9a7ef9936a8c508a29c9a') in 0.267046 seconds
+  Time since last request: 24.847735 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Banner03a.png
+  artifactKey: Guid(3bddeaa047d94ef42b7ca4d741378a66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Banner03a.png using Guid(3bddeaa047d94ef42b7ca4d741378a66) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2b0ad404a77e80efd151880bd9a72c00') in 0.0186825 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000047 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_BookPageRight01a.png
-  artifactKey: Guid(0737216c59bb570479f517adf48a6d47) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_BookPageRight01a.png using Guid(0737216c59bb570479f517adf48a6d47) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '430653ab6dc85fbede1a9570eef4ac2e') in 0.0451932 seconds
+  Time since last request: 0.000021 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar03a.png
+  artifactKey: Guid(62b4ce006a9e5fb4bb53ca79ee241a81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar03a.png using Guid(62b4ce006a9e5fb4bb53ca79ee241a81) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cabe25e1e44904e059dbf5cd90ca3212') in 0.0131952 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000055 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadA01a.png
-  artifactKey: Guid(c0bdb40ba7b1f8a4a933a8916d016e2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadA01a.png using Guid(c0bdb40ba7b1f8a4a933a8916d016e2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3a793c8ed4eb6aa3622a973de80e45fa') in 0.0385516 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_BookPageLeft01a.png
-  artifactKey: Guid(7a752db0b4b0f5a4ea8a1b47840b0a6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_BookPageLeft01a.png using Guid(7a752db0b4b0f5a4ea8a1b47840b0a6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cd0d8e4248fef91201b1263c06b0086e') in 0.048837 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000056 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadDPadLeft01a.png
-  artifactKey: Guid(1c4193d96cb0a6047b13d418faf310bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadDPadLeft01a.png using Guid(1c4193d96cb0a6047b13d418faf310bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dd9478bdc6ce45b012d75cbf8ca1ca16') in 0.0385924 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000064 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Handle03a.png
-  artifactKey: Guid(5003f112fad3ae045bec40eb194553be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Handle03a.png using Guid(5003f112fad3ae045bec40eb194553be) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b067cc345487e54829bdc00e39513e49') in 0.0429095 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000043 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadR301a.png
-  artifactKey: Guid(115f0445b1a449e4c8675b9e9bdfa7c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadR301a.png using Guid(115f0445b1a449e4c8675b9e9bdfa7c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '881fbbaad4f089f102064abda7083791') in 0.0411004 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadY01a.png
-  artifactKey: Guid(1f15bcc1b3410a64c914c255dabeee8f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadY01a.png using Guid(1f15bcc1b3410a64c914c255dabeee8f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eac02623043693ba9aaa6ff96b380b70') in 0.0619937 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000049 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_CommandPress01a.png
-  artifactKey: Guid(d397b2a391226ee4fa175d01a39d79f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_CommandPress01a.png using Guid(d397b2a391226ee4fa175d01a39d79f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4807eacf637ac758ed769f6b0c3f39ed') in 0.0560353 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Fill01b.png
-  artifactKey: Guid(77c2fb71a2e558e468983ec77063bfd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Fill01b.png using Guid(77c2fb71a2e558e468983ec77063bfd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6f9b5f3676ab24248c9d8a0c6d06c9f') in 0.0621491 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000048 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadShare01a.png
-  artifactKey: Guid(b44a34ad089409548a8b04cb32c9f003) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadShare01a.png using Guid(b44a34ad089409548a8b04cb32c9f003) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '44177e846dc8cdb6753a47d0fa55644b') in 0.039312 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000074 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_CommandHold01a.png
-  artifactKey: Guid(613981a117f7df142b020760d2eaa382) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_CommandHold01a.png using Guid(613981a117f7df142b020760d2eaa382) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cbd9b2cb5c2957f9c95fce4e61161fb1') in 0.0425726 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadDPadDown01a.png
-  artifactKey: Guid(e602e63126fd32b4d81769ffe79fea4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadDPadDown01a.png using Guid(e602e63126fd32b4d81769ffe79fea4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '83f44c8ed76f00f49b3161c4a7e0573a') in 0.0457691 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000054 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_BookCover01a.png
-  artifactKey: Guid(370832665c919904e866480f35aa1e70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_BookCover01a.png using Guid(370832665c919904e866480f35aa1e70) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9cc4fd3cf10457fe85950539d22a86c') in 0.0422283 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadR01a.png
-  artifactKey: Guid(0c880921e458cbc42a3277234c747cef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_GamepadR01a.png using Guid(0c880921e458cbc42a3277234c747cef) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c5cfc2fc528d9aa591f6eec7febff022') in 0.0371632 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_FrameSelect01a.png
-  artifactKey: Guid(03bd4c9eff787ca4e844f7d885de09d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_FrameSelect01a.png using Guid(03bd4c9eff787ca4e844f7d885de09d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2b3cb43c791db2f6b9e187ce26a4ebda') in 0.0359525 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Cursor01c.png
-  artifactKey: Guid(146c8d7e5b5704b48bb7cc495ea76842) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Cursor01c.png using Guid(146c8d7e5b5704b48bb7cc495ea76842) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '24e4218c0b485a874babb4886de61a8e') in 0.0399279 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Fill01a.png
-  artifactKey: Guid(5ef0a7e5792eef84ab8f5d107273a295) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Fill01a.png using Guid(5ef0a7e5792eef84ab8f5d107273a295) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'babd364e4297d5eed84460b50436f06c') in 0.0368187 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 2.163293 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconArrow01a.png
-  artifactKey: Guid(93d9351addea04c479d9447da2cff8a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconArrow01a.png using Guid(93d9351addea04c479d9447da2cff8a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2c62730b15a2a8bf6bef8b01c9d789b5') in 0.0410766 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconCoin01a.png
-  artifactKey: Guid(4abf514f4e8049a4d83b3acf7b3341b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconCoin01a.png using Guid(4abf514f4e8049a4d83b3acf7b3341b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ef58957be7dd6809cadf13e53a62ac9') in 0.0441074 seconds
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar11a.png
+  artifactKey: Guid(09ac02dbe965d4349b1208d5dacef3c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar11a.png using Guid(09ac02dbe965d4349b1208d5dacef3c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4645d8cc899946ac9aa39831ae0d8928') in 0.0179333 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000035 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconGear01a.png
-  artifactKey: Guid(b385a354d6a2a034d8183c74d467876f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconGear01a.png using Guid(b385a354d6a2a034d8183c74d467876f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7b7bd819ebeec8dae07b2b71bc519381') in 0.0389154 seconds
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar12a.png
+  artifactKey: Guid(5b5fd20c9b8e74a4ea24004aafede22b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar12a.png using Guid(5b5fd20c9b8e74a4ea24004aafede22b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '09a8444a1b6d00a738ba27b418716c04') in 0.0134645 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000060 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconEnergy01g.png
-  artifactKey: Guid(b68c1402bdb5651468ae007f9dfd9cc0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconEnergy01g.png using Guid(b68c1402bdb5651468ae007f9dfd9cc0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'efa5bfda640031a9b873029af858cca3') in 0.0457339 seconds
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_BarFill01g.png
+  artifactKey: Guid(9b5a5cc803b78b14ca7214bd4f670a6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_BarFill01g.png using Guid(9b5a5cc803b78b14ca7214bd4f670a6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5efa9106a4cec274bda8876df61d7b76') in 0.0155102 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconEnergy01d.png
-  artifactKey: Guid(4002109457cb1d4458359302eae7553d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconEnergy01d.png using Guid(4002109457cb1d4458359302eae7553d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4907729aeba810bf6078ccd5f3bf51b9') in 0.0436726 seconds
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Button01a_1.png
+  artifactKey: Guid(ed633e4d673045249a29f7e5fadc7c83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Button01a_1.png using Guid(ed633e4d673045249a29f7e5fadc7c83) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b9ece6e02d79e47929b989ab7f6b64bc') in 0.0129555 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1.281455 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconPause01a.png
-  artifactKey: Guid(6b7fc219e7d38364c969a98c880026f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconPause01a.png using Guid(6b7fc219e7d38364c969a98c880026f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '446dceb9fca7975b7bc8e1c55897fac0') in 0.0477176 seconds
+  Time since last request: 0.000021 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar07a.png
+  artifactKey: Guid(6b86cdb3ebe616741ba554b825a3f068) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar07a.png using Guid(6b86cdb3ebe616741ba554b825a3f068) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '419f298578374f1e7878ea7a44a38008') in 0.0145571 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconStar01a.png
-  artifactKey: Guid(1490cb42a042b6e4eb382cc1ea7ef7e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconStar01a.png using Guid(1490cb42a042b6e4eb382cc1ea7ef7e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8a7616c047b1410a6fea2ecc43ecddd7') in 0.0395712 seconds
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar04a.png
+  artifactKey: Guid(b86c0f0b6cfd7a942be2efe7bba1db3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar04a.png using Guid(b86c0f0b6cfd7a942be2efe7bba1db3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd97157333ef2fca69309dc9d816a4372') in 0.0151348 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000096 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Line01a.png
-  artifactKey: Guid(05be0cd02eb8811438f343718fac7060) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Line01a.png using Guid(05be0cd02eb8811438f343718fac7060) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5e3453b67b8a57ec33cfe916745a9fa1') in 0.0395165 seconds
+  Time since last request: 0.000018 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Button02a_2.png
+  artifactKey: Guid(a45c0b886fbb2c64ab00839faa31ae20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Button02a_2.png using Guid(a45c0b886fbb2c64ab00839faa31ae20) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e46122a60cb64f782908d9041589d7dc') in 0.0133751 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Slot01a.png
-  artifactKey: Guid(00be511b04e970843933f1359736c2ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Slot01a.png using Guid(00be511b04e970843933f1359736c2ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bd1bc8819d00642c0374bd87a9585c2d') in 0.0554202 seconds
+  Time since last request: 0.000025 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ButtonArrow01a.png
+  artifactKey: Guid(f1b73d8a12f1fdc4e8b5c5037921babb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ButtonArrow01a.png using Guid(f1b73d8a12f1fdc4e8b5c5037921babb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e426a4ea9f2be6e7eb4a790912c11376') in 0.017263 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Point01a.png
-  artifactKey: Guid(05fa6a326b383d84498f3c15f9d3e2b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Point01a.png using Guid(05fa6a326b383d84498f3c15f9d3e2b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '888e85595906798745866a0e1fc554ec') in 0.0420782 seconds
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameMarker01a.png
+  artifactKey: Guid(b6062af75e7f02a46aadb9dc9173a6de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameMarker01a.png using Guid(b6062af75e7f02a46aadb9dc9173a6de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8fb21de2261bf48f85594d72423c7d4a') in 0.0136634 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000053 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Marker01a.png
-  artifactKey: Guid(74138e65eb7c7bf4daa6d15aa8a686f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Marker01a.png using Guid(74138e65eb7c7bf4daa6d15aa8a686f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a7ca07652c571d84facfd1b5c74cab7') in 0.0371781 seconds
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ButtonCheck01a.png
+  artifactKey: Guid(f43b942e8e3df694baadcf8b29b126e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ButtonCheck01a.png using Guid(f43b942e8e3df694baadcf8b29b126e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '74b16d766e7b84164c67bd9891234ed3') in 0.021807 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar09a.png
+  artifactKey: Guid(c0fab40c6bbb1474e9191d1c3c91cee8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar09a.png using Guid(c0fab40c6bbb1474e9191d1c3c91cee8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '326d9a5a4c619303cbbbeb1b46177c58') in 0.0156124 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar02a.png
+  artifactKey: Guid(5acf89c00981a2c4c95c42ea20c49634) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Bar02a.png using Guid(5acf89c00981a2c4c95c42ea20c49634) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c9ce92897e18aa5cf57aceca3ffdb608') in 0.0120226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot01b.png
+  artifactKey: Guid(be9ee6bde720bf943a46c23c32111770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot01b.png using Guid(be9ee6bde720bf943a46c23c32111770) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '34930ddb6fe363a801a0340402423d5b') in 0.0134694 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot03b.png
+  artifactKey: Guid(e979dcf725cec754d8536991a7ed137a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot03b.png using Guid(e979dcf725cec754d8536991a7ed137a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e1d0c3a9b4936b04f50c923144977a8') in 0.0122704 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Handle05a.png
+  artifactKey: Guid(54a7abe83f33d3944afb9754d2306411) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Handle05a.png using Guid(54a7abe83f33d3944afb9754d2306411) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa350515e5c5eafe238d39a02b8ecef7') in 0.0164917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot03c.png
+  artifactKey: Guid(0b847f3a5aeba994998b086466eba7db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot03c.png using Guid(0b847f3a5aeba994998b086466eba7db) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6f6fcb6294a611d02e1ba3d5212d4dff') in 0.0119654 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot01c.png
+  artifactKey: Guid(a723dd397494ddb4db3473ab5809b5eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_FrameSlot01c.png using Guid(a723dd397494ddb4db3473ab5809b5eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e7dbbe3c28ed102854bdba4d7859583f') in 0.0158913 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Handle04a.png
+  artifactKey: Guid(f41614ab13435b84f80ddfebdb1f3ead) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Handle04a.png using Guid(f41614ab13435b84f80ddfebdb1f3ead) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9a8c52103f661b20b2a04890c5a72400') in 0.0168117 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.652663 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconCheck01b.png
+  artifactKey: Guid(59c2907d176e9f74ab971db492cbd8ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconCheck01b.png using Guid(59c2907d176e9f74ab971db492cbd8ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7abc810a41b529e0a7bfa197470b52b9') in 0.0136172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconCross01b.png
+  artifactKey: Guid(05382226f0b5fd84297b3725af2bdf09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconCross01b.png using Guid(05382226f0b5fd84297b3725af2bdf09) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9f8528216e1052d8a64126c23e0a6573') in 0.0125521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.146005 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconPlay01a.png
+  artifactKey: Guid(9eda424ecbe5ba441b6b6d58b41825cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconPlay01a.png using Guid(9eda424ecbe5ba441b6b6d58b41825cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c92fc06b2c17668d5b584966ee73a86b') in 0.0142546 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconPlay01d.png
+  artifactKey: Guid(222427e4e84bb2040a87dff183796a7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconPlay01d.png using Guid(222427e4e84bb2040a87dff183796a7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ac3c2c8e048f97a4ab1aa196f9dab25e') in 0.0117885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconStripe01a.png
+  artifactKey: Guid(faa550494e484004c96fabfb85b1b571) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_IconStripe01a.png using Guid(faa550494e484004c96fabfb85b1b571) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2fa23aa5afd14a7e656c02daa6aa041c') in 0.0118665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Select02a_2.png
+  artifactKey: Guid(c7ea39249a9b52344a0aee8f2675422e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Select02a_2.png using Guid(c7ea39249a9b52344a0aee8f2675422e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '527200efe04f96e1b13ffe03265f4264') in 0.0177224 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Select02a_4.png
+  artifactKey: Guid(bfdf6de846a86214c94ee5ae13ea8f1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Select02a_4.png using Guid(bfdf6de846a86214c94ee5ae13ea8f1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af2e5de8a644c4f86b9a469426ecca5c') in 0.0183684 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ToggleOn02a.png
+  artifactKey: Guid(a0101b040d3d3ba42965c683e4805c3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ToggleOn02a.png using Guid(a0101b040d3d3ba42965c683e4805c3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '037bd7891ca4ffbd4535e62474447191') in 0.0145261 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_InputField01a.png
+  artifactKey: Guid(09800065bdd606f439a236dd3f7709e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_InputField01a.png using Guid(09800065bdd606f439a236dd3f7709e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b043a7db66f367e394f4d10fe596f548') in 0.0122028 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ToggleOn01a.png
+  artifactKey: Guid(3545204ad80d22c4bbd4477aa6d1841e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ToggleOn01a.png using Guid(3545204ad80d22c4bbd4477aa6d1841e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a6b830e5a456a64577a921ee8b031cad') in 0.0136135 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ToggleOff03a.png
+  artifactKey: Guid(eaf80455d6ee3124498102e4231ea775) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_ToggleOff03a.png using Guid(eaf80455d6ee3124498102e4231ea775) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd1fb6515ebe373a805b7efdd85701730') in 0.0147454 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000036 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconStar01e.png
-  artifactKey: Guid(a4cfb2033bb5fac4abcadd039cf1922f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconStar01e.png using Guid(a4cfb2033bb5fac4abcadd039cf1922f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '91ab088cd6382955a5c96129dca21a9e') in 0.041308 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconPlay01a.png
-  artifactKey: Guid(5d847556e727daa4e8bfe5769f94bb95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_IconPlay01a.png using Guid(5d847556e727daa4e8bfe5769f94bb95) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3254de8c38da72155296a90100e7bc35') in 0.0436207 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000051 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Point02a.png
-  artifactKey: Guid(2e1f92493d6d1084b8944bb6b89be12c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Point02a.png using Guid(2e1f92493d6d1084b8944bb6b89be12c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '131ef2d69d54d2bb53e7a0101ecbd006') in 0.0432215 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Popup01a.png
-  artifactKey: Guid(f8a8703832cab1745a3a5dfbeb040aa1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/01_TravelBookLite/Sprites/UI_TravelBook_Popup01a.png using Guid(f8a8703832cab1745a3a5dfbeb040aa1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5769fbf2769ddb81259c473c946d550a') in 0.034285 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  path: Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Select01a_2.png
+  artifactKey: Guid(2cb7b84e976095f4a8baf2302a081f87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/sprt/Complete_UI_Essential_Pack_Free/Complete_UI_Essential_Pack_Free/01_Flat_Theme/Sprites/UI_Flat_Select01a_2.png using Guid(2cb7b84e976095f4a8baf2302a081f87) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '527916ac30ba55550df92365c12d8f4e') in 0.0191769 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
 
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AssetImportWorker is now disconnected from the server
